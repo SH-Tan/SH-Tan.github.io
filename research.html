@@ -7,7 +7,7 @@
 <meta property="og:description" content="Research by Shuhang Tan on graph curvature, neural network pruning, knowledge distillation, and efficient LLM inference.">
 <meta property="og:url" content="https://sh-tan.github.io/research.html">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://sh-tan.github.io/research.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css?v=20261214-mist">
+<link rel="canonical" href="https://sh-tan.github.io/research.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css?v=5d31acfc9418">
 <title>Research | Shuhang Tan</title>
 <meta name="theme-color" content="#0e4260">
 <script src="assets/scenery.js?v=20261214-mist" data-count="5" defer></script>
@@ -19,7 +19,12 @@
 <main id="main">
 <section id="projects" aria-labelledby="projects-title">
 <div class="section-heading"><h1 id="projects-title">Recent Research &amp; Projects</h1><a href="https://github.com/SH-Tan">GitHub &rarr;</a></div>
-<article class="project featured" id="dap"><p class="project-meta">Accepted at ICLR 2027 &middot; LLM compression</p><h2>Distillation-Aware Pruning for LLMs</h2>
+<article class="project" id="kv-cache" aria-labelledby="kv-cache-title">
+<p class="project-meta">Current exploration &middot; Efficient LLM inference</p>
+<h2 id="kv-cache-title">KV Cache Management for Long-Horizon Settings</h2>
+<p>I am exploring key-value (KV) cache eviction and memory management for language models operating over long contexts and multi-turn interactions. This work examines which cached information to retain, when to evict it, and how to allocate limited memory as context grows. The goal is to improve inference efficiency while preserving information needed for reliable behavior over extended tasks.</p>
+</article>
+<article class="project" id="dap"><p class="project-meta">Accepted at ICLR 2027 &middot; LLM compression</p><h2>Distillation-Aware Pruning for LLMs</h2>
 <p>How should we compress a language model when it can learn from a teacher afterward? Pruning typically aims to minimize the immediate damage from removing weights, but the least damaged model is not necessarily the strongest student after distillation. I study how the teacher&rsquo;s ability to recover that damage should guide what we prune.</p>
 <figure class="project-figure">
 <a href="assets/dap-method.svg" aria-label="View the DAP diagram at full size"><img src="assets/dap-method.svg" alt="Conventional magnitude pruning ranks weights by their absolute values; DAP ranks estimated irrecoverable damage by subtracting recoverability from pruning damage."></a>
@@ -49,11 +54,6 @@
 <div class="resource-links"><a href="https://arxiv.org/abs/2410.19607">Paper</a></div>
 </article>
 </div>
-<article class="project" id="kv-cache" aria-labelledby="kv-cache-title">
-<p class="project-meta">Current exploration &middot; Efficient LLM inference</p>
-<h2 id="kv-cache-title">KV Cache Management for Long-Horizon Settings</h2>
-<p>I am exploring key-value (KV) cache eviction and memory management for language models operating over long contexts and multi-turn interactions. This work examines which cached information to retain, when to evict it, and how to allocate limited memory as context grows. The goal is to improve inference efficiency while preserving information needed for reliable behavior over extended tasks.</p>
-</article>
 <article class="project" id="rcp-rf" aria-labelledby="rcp-title">
 <p class="project-meta">Autonomous driving &middot; IET Intelligent Transport Systems 2024</p>
 <h2 id="rcp-title">RCP-RF: Road-Car-Pedestrian Risk Assessment</h2>
